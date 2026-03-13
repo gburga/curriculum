@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giulio Burga Picardo | Senior Software Engineer</title>
+    <meta name="description"
+        content="Portfolio and CV of Giulio Burga Picardo, Senior Software Engineer based in Madrid.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="cursor-glow"></div>
+
+    <nav class="navbar">
+        <div class="logo">Giulio.</div>
+        <ul class="nav-links">
+            <li><a href="#about">Sobre Mí</a></li>
+            <li><a href="#experience">Experiencia</a></li>
+            <li><a href="#education">Educación</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">Hola, soy</p>
+            <h1 class="title">Giulio Burga Picardo</h1>
+            <h2 class="role">Senior Software Engineer</h2>
+            <p class="location">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Madrid y alrededores
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn primary">Contactar</a>
+                <a href="GiulioBurgaPicardo_Resume.pdf" target="_blank" class="btn secondary">Descargar CV</a>
+                <a href="https://www.linkedin.com/in/giulio-burga-picardo-9822ba49" target="_blank"
+                    class="btn secondary">LinkedIn</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <!-- Reemplazar con ruta real o dejar el placeholder si el usuario pone foto -->
+                <img src="profile.jpg" alt="Giulio Burga - Profile" id="profile-pic"
+                    onerror="this.src='https://via.placeholder.com/400x400/121212/00e5ff?text=Giulio'">
+            </div>
+            <div class="glow-effect"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section reveal">
+            <h2 class="section-title">Sobre Mí & Skills</h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Ingeniero de Software Senior con amplia experiencia en el diseño y desarrollo de soluciones
+                        backend escalables. Especializado en arquitecturas orientadas a eventos e implementaciones
+                        sólidas y limpias.</p>
+
+                    <div class="languages">
+                        <h3>Idiomas</h3>
+                        <ul>
+                            <li><strong>Español:</strong> Nativo</li>
+                            <li><strong>Inglés:</strong> Competencia Profesional (First Certificate)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">Java 21 & Spring Boot</div>
+                    <div class="skill-card">Node.js & NestJS</div>
+                    <div class="skill-card">TypeScript & JavaScript</div>
+                    <div class="skill-card">Apache Kafka & IBM MQ</div>
+                    <div class="skill-card">Docker & OpenShift</div>
+                    <div class="skill-card">AWS & CI/CD</div>
+                    <div class="skill-card">SQL & NoSQL (MongoDB, Redis)</div>
+                    <div class="skill-card">Arquitectura Hexagonal & DDD</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section reveal">
+            <h2 class="section-title">Experiencia Profesional</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Mar 2025 - Presente</span>
+                        <h3>Senior Software Engineer</h3>
+                        <h4>Renta 4</h4>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Oct 2019 - Mar 2025</span>
+                        <h3>Backend Developer (Java 21 | Spring Boot)</h3>
+                        <h4>Intelygenz</h4>
+                        <p>Desarrollo de solución e-commerce con <strong>Arquitectura Orientada a Eventos</strong> y
+                            <strong>DDD</strong>. Implementación de APIs (REST, GRPC, AVRO) y comunicación asíncrona
+                            mediante <strong>Kafka</strong> e <strong>IBM MQ</strong>. Programación reactiva (JavaRx),
+                            Arquitectura Hexagonal y testing avanzado (ATDD, JUnit, Mockito, Cucumber, k6, JMeter, Chaos
+                            testing). Bases de datos: MongoDB, Couchbase, Neo4j, Redis. Despliegues con
+                            <strong>Docker</strong> y <strong>OpenShift</strong> (CI/CD).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Abr 2018 - Sep 2019</span>
+                        <h3>Backend Developer (NestJS | NodeJS | TypeScript)</h3>
+                        <h4>Aluxion Labs</h4>
+                        <p>Diseño e implementación de bases de datos relacionales (PostgreSQL/MySQL) e infraestructura
+                            en <strong>AWS</strong>. Desarrollo de APIs REST con NodeJS (ExpressJS/NestJS) en
+                            <strong>TypeScript</strong>. Integraciones con múltiples servicios de terceros (AWS S3,
+                            SOAP, notificaciones push). CI/CD con <strong>Jenkins</strong> y despliegues usando
+                            <strong>Docker</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Ene 2017 - Mar 2018</span>
+                        <h3>Backend Developer (NodeJS | JavaScript)</h3>
+                        <h4>Optiva Media</h4>
+                        <p>Desarrollo de módulos Backend para gestión de metadatos de contenidos digitales. Creación de
+                            servicios API Rest integrando bases de datos SQLite y MySQL mediante Sequelize ORM.
+                            Automatización y CI/CD con <strong>AWS</strong>, Jenkins y GruntJS. Testing con JasmineJS.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Abr 2013 - Ene 2017</span>
+                        <h3>Full Stack Developer (Java | JavaScript)</h3>
+                        <h4>Cedint-UPM</h4>
+                        <p>Desarrollo de un sistema de domótica incluyendo aplicaciones web. Implementación de APIs REST
+                            usando Java, Maven y MySQL. Frontend desarrollado con JavaScript, HTML y CSS.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="education" class="section reveal">
+            <h2 class="section-title">Educación</h2>
+            <div class="education-card">
+                <h3>Grado en Ingeniería en Informática</h3>
+                <h4>Universidad Politécnica de Madrid</h4>
+                <p class="date">2010 - 2015</p>
+            </div>
+
+            <h3 class="courses-title">Cursos Destacados</h3>
+            <ul class="courses-list">
+                <li>Apache Kafka for Beginners v2</li>
+                <li>Arquitectura Hexagonal</li>
+                <li>Docker: De 0 a deployment</li>
+                <li>Principios SOLID</li>
+                <li>Desarrollo de servicios en la nube con HTML5, Javascript y node.js</li>
+                <li>Desarrollo en HTML5, CSS y Javascript de WebApps</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="section reveal">
+            <h2 class="section-title">Contacto</h2>
+            <p class="contact-desc">¿Hablamos de algún proyecto o posición? Envíame un mensaje.</p>
+
+            <form id="contact-form" action="https://formspree.io/f/mreylqjb" method="POST">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required
+                        placeholder="¿En qué te puedo ayudar?"></textarea>
+                </div>
+                <button type="submit" class="btn primary submit-btn">Enviar Mensaje</button>
+                <p class="form-status" id="form-status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Giulio Burga Picardo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
