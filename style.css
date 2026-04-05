@@ -107,6 +107,126 @@ h1, h2, h3, h4, .logo {
     color: var(--accent-primary);
 }
 
+/* Cookie Banner */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(20, 20, 29, 0.95);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(0, 229, 255, 0.3);
+    padding: 1.5rem 2rem;
+    z-index: 999;
+    display: none;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.cookie-banner.show {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.cookie-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cookie-text h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent-primary);
+}
+
+.cookie-text p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+.cookie-actions {
+    display: flex;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.btn-cookie {
+    padding: 0.7rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-fast);
+    border: none;
+}
+
+.btn-cookie.accept {
+    background: var(--accent-primary);
+    color: var(--bg-dark);
+    box-shadow: 0 4px 15px rgba(0, 229, 255, 0.3);
+}
+
+.btn-cookie.accept:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 229, 255, 0.5);
+}
+
+.btn-cookie.reject {
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--text-muted);
+}
+
+.btn-cookie.reject:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+/* Responsive Cookie Banner */
+@media (max-width: 768px) {
+    .cookie-banner.show {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .cookie-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .cookie-text p {
+        max-width: 100%;
+    }
+    
+    .cookie-actions {
+        width: 100%;
+        gap: 0.5rem;
+    }
+    
+    .btn-cookie {
+        flex: 1;
+    }
+}
+
 /* Navigation */
 .navbar {
     position: fixed;

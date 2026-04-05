@@ -1,3 +1,40 @@
+// Cookie Banner functionality
+function initCookieBanner() {
+    const cookieBanner = document.getElementById('cookie-banner');
+    const cookieAcceptBtn = document.getElementById('cookie-accept');
+    const cookieRejectBtn = document.getElementById('cookie-reject');
+    const COOKIE_CONSENT_KEY = 'cookieConsent';
+    
+    // Check if user has already made a choice
+    const userConsent = localStorage.getItem(COOKIE_CONSENT_KEY);
+    
+    if (!userConsent) {
+        // Show banner after a short delay for better UX
+        setTimeout(() => {
+            cookieBanner.classList.add('show');
+        }, 500);
+    }
+    
+    // Accept cookies
+    cookieAcceptBtn.addEventListener('click', () => {
+        localStorage.setItem(COOKIE_CONSENT_KEY, 'accepted');
+        cookieBanner.classList.remove('show');
+    });
+    
+    // Reject cookies
+    cookieRejectBtn.addEventListener('click', () => {
+        localStorage.setItem(COOKIE_CONSENT_KEY, 'rejected');
+        cookieBanner.classList.remove('show');
+    });
+}
+
+// Initialize cookie banner on page load
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initCookieBanner);
+} else {
+    initCookieBanner();
+}
+
 // Custom Cursor effect
 const cursorGlow = document.getElementById('cursor-glow');
 
